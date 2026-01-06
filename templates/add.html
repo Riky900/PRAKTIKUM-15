@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Buku</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Tambah Buku</h2>
+
+    <form method="post">
+        <input type="text" name="judul" placeholder="Judul Buku" required>
+        <input type="text" name="penulis" placeholder="Penulis" required>
+        <button type="submit">Simpan</button>
+    </form>
+
+    <a href="/">← Kembali</a>
+</div>
+
+</body>
+</html>
